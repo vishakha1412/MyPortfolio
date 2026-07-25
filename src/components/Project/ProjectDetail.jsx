@@ -1,7 +1,7 @@
  import React from "react";
 import { useParams, NavLink } from "react-router-dom";
 import { motion } from "framer-motion";
-import projects from "../data/projects"; // adjust path to your projects.js
+import projects from "../data/projects"; 
 
 const ProjectDetail = () => {
   const { id } = useParams();

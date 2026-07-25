@@ -20,6 +20,12 @@ const certificates = [
     image:'/cert9.png'
   },
   {
+    title:"Artificial Intelligence Fundamentals",
+    issuer:"IBM SkillsBuild",
+    date:"july 2026",
+    image:"/cert11.png"
+  },
+  {
     title:"Exploratory Data Analysis",
     issuer:"futureskills prime",
     date:"july 2026",

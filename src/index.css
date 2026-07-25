@@ -4,3 +4,11 @@
   --color-fuchsia-400: oklch(0.74 0.238 322.16);
   --color-fuchsia-500: oklch(0.667 0.295 322.15);
  }
+
+@keyframes pulseGlow {
+  0%, 100% { filter: drop-shadow(0 0 6px #00ffff); }
+  50% { filter: drop-shadow(0 0 12px #00ffff); }
+}
+.animate-pulse-glow {
+  animation: pulseGlow 2s infinite ease-in-out;
+}

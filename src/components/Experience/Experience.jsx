@@ -2,34 +2,56 @@ import React, { useState } from "react";
 import { NavLink } from "react-router-dom";
 import { FcBiotech, FcFlashOn, FcMindMap } from "react-icons/fc";
 import { motion } from "framer-motion";
-
-// Experience Data
+import { Link } from "react-router-dom";
+import { FaFilePdf } from "react-icons/fa"; 
 const experiences = [
+   {
+    icon: <FcBiotech />,
+    title: "Edunet Foundation Internship – AI SkillsBuild",
+    description:
+      "Selected for a 6-week internship via Edunet Foundation under the SkillsBuild Program on Artificial Intelligence. Duration: 15th July 2026 – 26th August 2026. Focused on employability skills, confidence building, and real-world AI applications.",
+    date: "2026",
+    link: "/docs/edunet.pdf" 
+  },
+   {
+    icon: <FcFlashOn />,
+    title: "Wheeltrix Web Development Internship",
+    description:
+      "Selected for a 2-month remote internship at Wheeltrix, starting 25th June 2026. Engaged in hands-on projects to strengthen web design and development skills, with emphasis on confidentiality, client trust, and professional growth.",
+    date: "2026",
+    link: "/docs/wheeltrix.pdf"
+  },
+   {
+    icon: <FcMindMap />,
+    title: "PBEL Virtual Internship – Generative AI",
+    description:
+      "Currently pursuing a PBEL Virtual Internship focused on Generative AI...",
+    date: "2026",
+    link: "/docs/pbel.pdf"
+  },
+   {
+    icon: <FcFlashOn />,
+    title: "IEEE Ignite Volunteer 2025",
+    description:
+      "Volunteered at Ignite, a flagship event by IEEE Society...",
+    date: "2025",
+    
+  },
   {
     icon: <FcBiotech />,
     title: "SIH Hackathon 2025",
     description:
-      "Participated in Smart India Hackathon as part of a cross-functional team. Tackled real-world challenges with scalable tech solutions, collaborating on backend logic, UI flows, and final pitch delivery.",
+      "Participated in Smart India Hackathon as part of a cross-functional team...",
     date: "2025",
+    
   },
-  {
-    icon: <FcFlashOn />,
-    title: "IEEE Ignite Volunteer 2025",
-    description:
-      "Volunteered at Ignite, a flagship event by IEEE Society. Managed logistics, coordinated speaker sessions, and designed interactive onboarding materials to ensure an inclusive and engaging experience for attendees.",
-    date: "2025",
-  },
-  {
-    icon: <FcMindMap />,
-    title: "PBEL Virtual Internship – Generative AI",
-    description:
-      "Currently pursuing a PBEL Virtual Internship focused on Generative AI. Working on hands-on projects involving LangChain, multi-agent systems, and AI-driven workflows to build scalable, real-world applications.",
-    date: "2026",
-  },
+ 
+ 
+  
 ];
 
-// Reusable Card
-const ExperienceCard = ({ icon, title, description, delay }) => (
+ 
+const ExperienceCard = ({ icon, title, description, delay, link }) => (
   <motion.div
     initial={{ opacity: 0, y: 50 }}
     animate={{ opacity: 1, y: 0 }}
@@ -41,11 +63,15 @@ const ExperienceCard = ({ icon, title, description, delay }) => (
       {icon} {title}
     </h3>
     <p className="text-white/90 text-sm leading-relaxed">{description}</p>
+    {link && (
+      <a href={link} target="_blank" rel="noopener noreferrer" className="inline-block mt-3">
+        <FaFilePdf className="w-5 h-5 text-red-400 hover:text-red-600" />
+      </a>
+    )}
   </motion.div>
 );
-
-// Timeline Item
-const TimelineItem = ({ icon, title, description, date, index }) => (
+ 
+const TimelineItem = ({ icon, title, description, date, index, link }) => (
   <motion.div
     initial={{ opacity: 0, x: index % 2 === 0 ? -100 : 100 }}
     animate={{ opacity: 1, x: 0 }}
@@ -58,24 +84,29 @@ const TimelineItem = ({ icon, title, description, date, index }) => (
       </h3>
       <p className="text-white/90 text-sm leading-relaxed">{description}</p>
       <span className="block mt-3 text-xs text-white/70 font-mono">{date}</span>
+      {link && (
+        <a href={link} target="_blank" rel="noopener noreferrer" className="inline-block mt-2">
+          <FaFilePdf className="w-5 h-5 text-red-400 hover:text-red-600" />
+        </a>
+      )}
     </div>
   </motion.div>
 );
 
 export const Experience = () => {
-  const [view, setView] = useState("grid"); // toggle between grid and timeline
+  const [view, setView] = useState("grid"); 
 
   return (
     <div
       className="min-h-screen flex flex-col justify-center items-center bg-gradient-to-br from-teal-400 via-blue-600 to-teal-400 px-6 py-12 text-white"
       style={{
-        backgroundImage: 'url("/bg1.jpg")',
+        backgroundImage: 'url("/bg-ex.jpg")',
         backgroundRepeat: "no-repeat",
         backgroundSize: "cover",
         backgroundPosition: "center",
       }}
     >
-      {/* Heading */}
+    
       <motion.h2
         initial={{ opacity: 0, scale: 0.8 }}
         animate={{ opacity: 1, scale: 1 }}
@@ -85,7 +116,7 @@ export const Experience = () => {
         💼 Experience
       </motion.h2>
 
-      {/* Toggle Buttons */}
+    
       <div className="flex gap-4 mb-8">
         <button
           onClick={() => setView("grid")}
@@ -105,7 +136,7 @@ export const Experience = () => {
         </button>
       </div>
 
-      {/* Conditional Rendering */}
+       
       {view === "grid" ? (
         <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
           {experiences.map((exp, index) => (
@@ -115,6 +146,7 @@ export const Experience = () => {
               title={exp.title}
               description={exp.description}
               delay={index * 0.3}
+              link={exp.link}
             />
           ))}
         </div>
@@ -129,19 +161,20 @@ export const Experience = () => {
               description={exp.description}
               date={exp.date}
               index={index}
+              link={exp.link}
             />
           ))}
         </div>
       )}
 
-      {/* Contact Button */}
+   
       <motion.button
         whileHover={{ scale: 1.1 }}
         whileTap={{ scale: 0.95 }}
         className="px-4 py-2 rounded-lg font-semibold text-black shadow-lg transition-all duration-300 bg-gradient-to-r from-fuchsia-300 via-slate-300 to-cyan-300 hover:from-purple-500 hover:via-cyan-500 hover:to-blue-500 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-blue-400 m-2 min-w-md max-md:min-w-full text-center hover:shadow-xl font-serif hover:text-white mt-10"
       >
         <NavLink to="/certificate" className="text-lg font-semibold">
-          Contact Me
+          Explore my Certification
         </NavLink>
       </motion.button>
     </div>

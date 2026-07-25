@@ -127,6 +127,17 @@ export const projects = [
     tech: ["React", "Tailwind"],
     github: "https://github.com/vishakha1412/AyurTrace"
   },
+    {
+    name: "EDA on XYZ Dataset",
+  //image: "📊",
+  domain:"Data Science",
+  color: "from-blue-400 to-cyan-500",
+  description: "Exploratory Data Analysis using Python, Pandas, and Matplotlib.",
+  tech:["sklearn","Python","Numpy","Pandas","Matplotlib","Seaborn"],
+  link: "https://github.com/vishakha1412/Data-Cleaning-Visualization-Project1-titanic_dataset-/blob/main/Data_Cleaning_%26_Visualization_Project.ipynb",
+   github: "https://github.com/vishakha1412/Data-Cleaning-Visualization-Project1-titanic_dataset-"
+  }
+ 
  
  
  

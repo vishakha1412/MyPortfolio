@@ -41,7 +41,7 @@ const DomainProjects = () => {
             {domain} Projects
           </h1>
 
-          {/* Under Development Section */}
+        
           {underDevProjects.length > 0 && (
             <div className="mb-12">
               <motion.h2
@@ -83,7 +83,7 @@ const DomainProjects = () => {
             </div>
           )}
 
-          {/* Normal Projects Section */}
+        
           {normalProjects.length > 0 && (
             <div>
               <h2 className="text-2xl font-bold text-purple-700 mb-6 text-center">

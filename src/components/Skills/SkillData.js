@@ -8,7 +8,7 @@ export const skillByDomain = {
  "MongoDB", "Mongoose", "Redux", "REST APIs",
  "JWT Authentication"],
 CodingLanguage: ["Java","Python","c"],// "SQL",
-  ai:  ["NumPy",'Pandas', 'LangChain','RAG architecture','EDA(Exploratory data analysis)',  "Vector Databases", "ChromaDB", "Mistral AI", "Prompt Engineering","Scikit-learn","Basic Machine Learning"],
+  ai:  ["NumPy",'Pandas', 'LangChain','RAG architecture','EDA(Exploratory data analysis)',  "Vector Databases", "ChromaDB", "Mistral AI", "Prompt Engineering","Scikit-learn","Basic Machine Learning","LangGraph"],
   /*  ,  "Matplotlib",
   "Seaborn ,  ,
   "Feature Engineering",
