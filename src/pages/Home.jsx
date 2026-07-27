@@ -64,7 +64,8 @@ export const Home = () => {
     transition={{ duration: 1 }}
     className="max-w-3xl text-center  leading-relaxed text-gray-700 text-lg font-semibold"
   >
-  I’m Vishakha Sharma, a third‑year B.Tech student specializing in full‑stack development with the MERN stack. I focus on building scalable, user‑centric applications and am currently exploring Generative AI and multi‑agent systems to integrate intelligent workflows into modern products.
+  I’m Vishakha Sharma, a passionate developer specializing in full‑stack development with the MERN stack. I love creating responsive, scalable web experiences and exploring Generative AI to bring intelligence into modern applications.
+<span className='text-red-500 drop-shadow-amber-400'>Want to know more about me?</span>
   </motion.p>
   </motion.div>
 

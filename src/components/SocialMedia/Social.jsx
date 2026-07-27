@@ -37,24 +37,24 @@ export const Social = () => {
         backgroundPosition: "center",
       }}
     >
-      {/* Heading */}
+     
       <motion.h1
         initial={{ opacity: 0, y: -30 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.6 }}
-        className="text-3xl sm:text-4xl md:text-5xl font-bold mb-10 flex items-center gap-3 text-center"
+        className="text-3xl sm:text-4xl md:text-5xl font-extrabold mb-12 flex items-center gap-3 text-center"
       >
         <motion.span
           initial={{ y: 0 }}
           animate={{ y: [0, -10, 0] }}
           transition={{ repeat: Infinity, duration: 2 }}
         >
-          🚀
+          🌐
         </motion.span>
-        CONNECT WITH ME...
+        Let’s Connect Professionally
       </motion.h1>
 
-      {/* Social Cards */}
+     
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 w-full max-w-5xl">
         {socialLinks.map((link, index) => (
           <motion.a
@@ -81,7 +81,7 @@ export const Social = () => {
         ))}
       </div>
 
-      {/* Back to Home Button */}
+   
       <motion.div
         initial={{ opacity: 0, y: 20 }}
         animate={{ opacity: 1, y: 0 }}

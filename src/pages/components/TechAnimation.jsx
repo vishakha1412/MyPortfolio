@@ -25,11 +25,12 @@ const TechAnimation = () => {
         "/icons/react.png",
         "/icons/tailwind.png",
         "/icons/node.png",
-      
+          "/icons/python.png",
         "/icons/html.png",
         "/icons/css.png",
           "/icons/mongodb.png",
-        "/icons/javascript.png"
+        "/icons/javascript.png",
+         "/icons/langchain.png",
       ].map((icon, idx) => (
         <img
           key={idx}
@@ -46,7 +47,8 @@ const TechAnimation = () => {
         "/icons/html.png",
         "/icons/css.png",
         "/icons/mongodb.png",
-        "/icons/javascript.png"
+        "/icons/javascript.png",
+         "/icons/langchain.png",
       ].map((icon, idx) => (
         <img
           key={`repeat1-${idx}`}
@@ -79,10 +81,11 @@ const TechAnimation = () => {
          "/icons/react.png",
         "/icons/tailwind.png",
         "/icons/node.png",
-        
+        "/icons/python.png",
         "/icons/html.png",
         "/icons/css.png",
         "/icons/mongodb.png",
+        "/icons/langchain.png",
         "/icons/javascript.png"
       ].map((icon, idx) => (
         <img
@@ -100,10 +103,11 @@ const TechAnimation = () => {
         "/icons/docker.svg",
         "/icons/aws.svg",
         "/icons/vscode.svg",*/
+        "/icons/python.png",
          "/icons/react.png",
         "/icons/tailwind.png",
         "/icons/node.png",
-       
+         "/icons/langchain.png",
         "/icons/html.png",
         "/icons/css.png",
          "/icons/mongodb.png",

@@ -56,7 +56,7 @@ export const Intro = () => {
         
       
         <motion.div
-          className="flex gap-1 flex-wrap text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-extrabold shadow-2xl p-4 sm:p-6 bg-white/20 backdrop-blur-md rounded-lg text-cyan-100    "
+          className="flex gap-1 flex-wrap text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-extrabold shadow-2xl p-4 sm:p-6 bg-white/20 backdrop-blur-md rounded-lg text-cyan-100  font-serif    "
           variants={container}
           animate="animate"
           role="heading"
@@ -67,7 +67,7 @@ export const Intro = () => {
               {char}
             </motion.span>
           ))}
-          <motion.span variants={child}>👋</motion.span>
+           
         </motion.div>
 
        
