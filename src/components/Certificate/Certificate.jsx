@@ -5,21 +5,25 @@ import 'aos/dist/aos.css';
 import { NavLink } from 'react-router-dom';
 
 const certificates = [
-  { title: 'MERN Stack Development', issuer: 'Udemy', date: 'November 2025', image: '/cert1.jpg' },
-  { title:'GenAI Powered Data Analytics Job Simulation', issuer:'Forage', date:'July 2026', image:'/cert9.png' },
-  { title:"Artificial Intelligence Fundamentals", issuer:"IBM SkillsBuild", date:"July 2026", image:"/cert11.png" },
-  { title:"Exploratory Data Analysis", issuer:"FutureSkills Prime", date:"July 2026", image:"/cert8.png" },
-  { title:"Artificial Intelligence Tutorial", issuer:"IBM SkillsBuild", date:"July 2026", image:"/cert10.png" },
-  { title:"Digital Application Fundamentals ASSESSMENT", issuer:"FutureSkills Prime / Nasscom", date:"July 2026", image:"/daf-assistment.png" },
-  { title:"Exploratory Data Analysis ASSESSMENT", issuer:"FutureSkills Prime / Nasscom", date:"July 2026", image:"/eda-assistment.png" },
-  { title:"Digital Application Fundamentals (STEM)", issuer:"Nasscom IT-ITeS SSC", date:"June 2026", image:"/cert6.png" },
-  { title:"Getting started with Generative AI", issuer:"IBM SkillsBuild", date:"July 2026", image:'/cert12.png' },
-  { title: 'Frontend Development', issuer: 'Elite Coder', date: 'November 2025', image: '/cert3.png' },
-  { title: 'Secure Verse', issuer: 'TechTribe Community', date: 'December 2025', image: '/secureverse.jpg' },
-  { title:'Yuva AI for All', issuer:'Gov Initiative', date:'June 2026', image:'/cert4.png' },
-  { title:"Agents and Workflow", issuer:"OpenAI Academy", date:"June 2026", image:"/cert5.png" },
-  { title:"Effective Leadership", issuer:"Deloitte", date:"June 2026", image:"/cert7.png" },
-  { title: 'Data Science', issuer: '1stop', date: 'February 2025', image: '/cert2.png' },
+{title:"Make Agentic AI work for you",issuer:"IBM SkillsBuild",date:"August 2026",image:"/cert15.png"},
+{title:"Unleashing the Power of AI Agents",issuer:"IBM SkillsBuild",date:"August 2026",image:"/cert13.png"},
+{title:"Introduction to Retrieval AUgmented Generation",issuer:"IBM SkillsBuild",date:"August 2026",image:"/cert14.png"},
+{title:"GenAI Powered Data Analytics Job Simulation",issuer:"Forage",date:"July 2026",image:"/cert9.png"},
+{title:"Artificial Intelligence Fundamentals",issuer:"IBM SkillsBuild",date:"July 2026",image:"/cert11.png"},
+{title:"Exploratory Data Analysis",issuer:"FutureSkills Prime",date:"July 2026",image:"/cert8.png"},
+{title:"Artificial Intelligence Tutorial",issuer:"IBM SkillsBuild",date:"July 2026",image:"/cert10.png"},
+{title:"Digital Application Fundamentals ASSESSMENT",issuer:"FutureSkills Prime / Nasscom",date:"July 2026",image:"/daf-assistment.png"},
+{title:"Exploratory Data Analysis ASSESSMENT",issuer:"FutureSkills Prime / Nasscom",date:"July 2026",image:"/eda-assistment.png"},
+{title:"Getting started with Generative AI",issuer:"IBM SkillsBuild",date:"July 2026",image:"/cert12.png"},
+{title:"Digital Application Fundamentals (STEM)",issuer:"Nasscom IT-ITeS SSC",date:"June 2026",image:"/cert6.png"},
+{title:"Yuva AI for All",issuer:"Gov Initiative",date:"June 2026",image:"/cert4.png"},
+{title:"Agents and Workflow",issuer:"OpenAI Academy",date:"June 2026",image:"/cert5.png"},
+{title:"Effective Leadership",issuer:"Deloitte",date:"June 2026",image:"/cert7.png"},
+{title:"Secure Verse",issuer:"TechTribe Community",date:"December 2025",image:"/secureverse.jpg"},
+{title:"MERN Stack Development",issuer:"Udemy",date:"November 2025",image:"/cert1.jpg"},
+{title:"Frontend Development",issuer:"Elite Coder",date:"November 2025",image:"/cert3.png"},
+{title:"Data Science",issuer:"1stop",date:"February 2025",image:"/cert2.png"}
+
 ];
 
 export const Certificate = () => {
