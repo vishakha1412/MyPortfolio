@@ -10,6 +10,17 @@ export const projects = [
     github: "https://github.com/vishakha1412/Research_Generative_AI",
     underDevelopment:false
   },
+  {
+id:13,
+title:"MeraDost-AI buddy",
+image:"/meradost.png",
+domain:"AI-ML",
+description:"MeraDost is an AI-powered chatbot that leveragese One place for a student's everything: 💬 General chat with an LLM, 📄 RAG: upload PDF/DOCX/TXT and chat with your documents,🌐 Research Agent (Tavily web search),🧑‍💼 Mock interview practice, 📝 Exam prep (question generation + evaluation), ✍️ Assignment helper ",
+tech:["Python","Langchain","AI APIs","Reactjs","LangGraph"],
+github:"https://github.com/vishakha1412/MeraDost_student_AI_friend",
+underDevelopment:false,
+link:"https://mera-dost-student-ai-friend.vercel.app/"
+  },
    {
     id:2,
     title:"JobPortal",
