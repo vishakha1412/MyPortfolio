@@ -5,6 +5,8 @@ import 'aos/dist/aos.css';
 import { NavLink } from 'react-router-dom';
 
 const certificates = [
+{title:"Virtual Internship via FSP (24June - 27Aug 26) - Generative AI",issuer:"IBMMooc",date:"september 2026",image:"/cert16.png"},
+{title:"Training on Artificial Intelligence",issuer:"Edunet Foundation",date:"august 2026",image:"/cert17.png"},
 {title:"Make Agentic AI work for you",issuer:"IBM SkillsBuild",date:"August 2026",image:"/cert15.png"},
 {title:"Unleashing the Power of AI Agents",issuer:"IBM SkillsBuild",date:"August 2026",image:"/cert13.png"},
 {title:"Introduction to Retrieval AUgmented Generation",issuer:"IBM SkillsBuild",date:"August 2026",image:"/cert14.png"},

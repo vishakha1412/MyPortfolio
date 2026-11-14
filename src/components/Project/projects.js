@@ -50,7 +50,7 @@ link:"https://mera-dost-student-ai-friend.vercel.app/"
      description:"A multi-organisation feedback collection system built with MongoDB, Express, React (Vite + Tailwind CSS + Framer Motion), and Node.js.",
      tech:["React","Tailwind","nodejs","Express","MongoDB",'Framer Motion'], 
      github:"https://github.com/vishakha1412/Feedback_Collection-wheeltrix-",
-      underDevelopment:true
+      underDevelopment:false
 
 
 
@@ -147,6 +147,17 @@ link:"https://mera-dost-student-ai-friend.vercel.app/"
   tech:["sklearn","Python","Numpy","Pandas","Matplotlib","Seaborn"],
   link: "https://github.com/vishakha1412/Data-Cleaning-Visualization-Project1-titanic_dataset-/blob/main/Data_Cleaning_%26_Visualization_Project.ipynb",
    github: "https://github.com/vishakha1412/Data-Cleaning-Visualization-Project1-titanic_dataset-"
+  },
+  {
+    id:14,
+    title:"Customer_Behavior_Analysis",
+    image:"/customer_behavior.png",
+    domain:"Data Analysis",
+    description:"Customer Behavior Analysis using Python, Pandas, and Matplotlib.",
+    tech:["sklearn","Python","Numpy","Pandas","PowerBI","SQL"],
+    github: "https://github.com/vishakha1412/Customer-Shopping-Behaviour-and-Retail-Sales-Analysis.",
+
+
   }
  
  
