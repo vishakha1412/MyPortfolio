@@ -150,7 +150,7 @@ link:"https://mera-dost-student-ai-friend.vercel.app/"
   },
   {
     id:14,
-    title:"Customer_Behavior_Analysis",
+    title:"Customer Behavior Analysis" ,
     image:"/customer_behavior.png",
     domain:"Data Analysis",
     description:"Customer Behavior Analysis using Python, Pandas, and Matplotlib.",

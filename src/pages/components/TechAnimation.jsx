@@ -36,7 +36,7 @@ const TechAnimation = () => {
           key={idx}
           src={icon}
           alt="tech-icon"
-          className="h-25 w-25 object-contain "
+          className="h-20 w-20 object-contain "
         />
       ))}
     
@@ -54,7 +54,7 @@ const TechAnimation = () => {
           key={`repeat1-${idx}`}
           src={icon}
           alt="tech-icon"
-          className="h-25 w-25 object-contain"
+          className="h-20 w-20 object-contain"
         />
       ))}
     </motion.div>
@@ -92,7 +92,7 @@ const TechAnimation = () => {
           key={idx}
           src={icon}
           alt="tech-icon"
-          className="h-25 w-25 object-contain"
+          className="h-20 w-20 object-contain"
         />
       ))}
       {/* Duplicate for seamless loop */}
@@ -117,7 +117,7 @@ const TechAnimation = () => {
           key={`repeat2-${idx}`}
           src={icon}
           alt="tech-icon"
-          className="h-25 w-25 object-contain"
+          className="h-20 w-20 object-contain"
         />
       ))}
     </motion.div>

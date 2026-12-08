@@ -6,6 +6,7 @@ import 'aos/dist/aos.css';
 import Typewriter from 'typewriter-effect';
 import { FaMousePointer } from "react-icons/fa";
 import { FaGithub ,FaLinkedin} from "react-icons/fa";
+import { FaDownload } from "react-icons/fa";
 
 export const Intro = () => {
   useEffect(() => {
@@ -42,7 +43,7 @@ export const Intro = () => {
 
   return (
     <section
-      className="min-h-screen flex flex-col md:flex-row justify-center items-center px-6 py-10 text-white text-center md:text-left bg-cover bg-center mx-5"
+      className="min-h-screen flex flex-col md:flex-row justify-center items-center px-6 py-10 text-white text-center md:text-left bg-cover bg-center mx-5 pt-25"
       style={{
         backgroundImage: 'url("/bg1.jpg")',
         backgroundRepeat: 'no-repeat',
@@ -108,45 +109,63 @@ export const Intro = () => {
         </motion.p>
 
      
-        <motion.div
-          initial={{ opacity: 0, scale: 0.95 }}
-          animate={{ opacity: 1, scale: 1 }}
-          transition={{ delay: 2.5, duration: 0.8 }}
-          className="flex flex-col sm:flex-row items-center gap-4"
-          data-aos="fade-up "
-        >
-          <button
-            className="px-4 py-2 rounded-lg font-semibold text-black shadow-lg transition-all duration-300 bg-gradient-to-r from-fuchsia-300 via-slate-300 to-cyan-300 hover:from-purple-500 hover:via-cyan-500 hover:to-blue-500 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-blue-400 m-2 text-center hover:scale-105 hover:shadow-xl font-serif hover:text-white"
-            aria-label="Download Resume"
-          >
-            <a href="/VishakhaResume.pdf" download className="block text-center text-base sm:text-lg">
-              Download Resume
-            </a>
-          </button>
-          <div className="flex items-center justify-center gap-4 mt-4">
+        
+<motion.div
+  initial={{ opacity: 0, scale: 0.95 }}
+  animate={{ opacity: 1, scale: 1 }}
+  transition={{ delay: 2.5, duration: 0.8 }}
+  className="flex flex-col sm:flex-row items-center gap-4"
+  data-aos="fade-up"
+>
+   
+  <div className="flex items-center gap-3">
+   
+    <a
+      href="/VishakhaResume.pdf"
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Preview Resume"
+      className="px-4 py-2 rounded-lg font-semibold text-black shadow-lg transition-all duration-300 bg-gradient-to-r from-fuchsia-300 via-slate-300 to-cyan-300 hover:from-purple-500 hover:via-cyan-500 hover:to-blue-500 hover:scale-105 hover:shadow-xl font-serif hover:text-white"
+    >
+      Preview Resume
+    </a>
+
+   
+    <a
+      href="/VishakhaResume.pdf"
+      download="VishakhaResume.pdf"
+      aria-label="Download Resume"
+      title="Download Resume"
+      className="p-3 rounded-full text-black shadow-lg transition-all duration-300 bg-gradient-to-r from-fuchsia-300 via-slate-300 to-cyan-300 hover:from-purple-500 hover:via-cyan-500 hover:to-blue-500 hover:scale-110 hover:shadow-xl hover:text-white"
+    >
+      <FaDownload className="w-5 h-5" />
+    </a>
+  </div>
+
   
-           <a
-             href="https://github.com/vishakha1412"  
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="Visit GitHub Profile"
-            className="inline-block p-2 rounded-full bg-gradient-to-r from-fuchsia-300 via-slate-300 to-cyan-300 hover:from-purple-500 hover:via-cyan-500 hover:to-blue-500 transition-all duration-300 shadow-lg hover:shadow-xl hover:scale-110"
-              >
-           <FaGithub className="w-6 h-6 text-black hover:text-white drop-shadow-[0_0_6px_#00ffff] animate-pulse" />
-             </a>
- 
-               <a
-              href= "https://www.linkedin.com/in/vishakha-sharma-0a056032a"
-               target="_blank"
-               rel="noopener noreferrer"
-             aria-label="Visit LinkedIn Profile"
-              className="inline-block p-2 rounded-full bg-gradient-to-r from-fuchsia-300 via-slate-300 to-cyan-300 hover:from-purple-500 hover:via-cyan-500 hover:to-blue-500 transition-all duration-300 shadow-lg hover:shadow-xl hover:scale-110"
-               >
-               <FaLinkedin className="w-6 h-6 text-black hover:text-white        drop-shadow-[0_0_6px_#00ffff] animate-pulse" />
-               </a>
-                </div>
-          
-        </motion.div>
+  <div className="flex items-center justify-center gap-4 mt-4 sm:mt-0">
+    <a
+      href="https://github.com/vishakha1412"
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Visit GitHub Profile"
+      className="inline-block p-2 rounded-full bg-gradient-to-r from-fuchsia-300 via-slate-300 to-cyan-300 hover:from-purple-500 hover:via-cyan-500 hover:to-blue-500 transition-all duration-300 shadow-lg hover:shadow-xl hover:scale-110"
+    >
+      <FaGithub className="w-6 h-6 text-black hover:text-white drop-shadow-[0_0_6px_#00ffff] animate-pulse" />
+    </a>
+
+    <a
+      href="https://www.linkedin.com/in/vishakha-sharma-0a056032a"
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Visit LinkedIn Profile"
+      className="inline-block p-2 rounded-full bg-gradient-to-r from-fuchsia-300 via-slate-300 to-cyan-300 hover:from-purple-500 hover:via-cyan-500 hover:to-blue-500 transition-all duration-300 shadow-lg hover:shadow-xl hover:scale-110"
+    >
+      <FaLinkedin className="w-6 h-6 text-black hover:text-white drop-shadow-[0_0_6px_#00ffff] animate-pulse" />
+    </a>
+  </div>
+</motion.div>
+
       </div>
 
     
